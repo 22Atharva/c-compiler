@@ -13,7 +13,7 @@ const dmSans = DM_Sans({
 export const metadata: Metadata = {
   title: "Atharva Thapa - Full-Stack Developer & CS Student",
   description:
-    "Computer Science student at Graphic Era University with expertise in full-stack development, machine learning, and system design. Currently interning at ONGC.",
+    "Computer Science student at Graphic Era University with expertise in full-stack development and machine learning. Currently interning at ONGC.",
   generator: "v0.app",
 }
 
